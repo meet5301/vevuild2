@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact VeVuild Technologies</title>
+<meta name="description" content="Start a conversation with VeVuild about your next project, partnership or career.">
+<meta name="theme-color" content="#8f1509">
+<meta property="og:title" content="Contact VeVuild Technologies">
+<meta property="og:description" content="Start a conversation with VeVuild about your next project, partnership or career.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VeVuild Technologies">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23cf2613'/%3E%3Cpath d='M6 8l10 17L26 8h-4.5L16 17.5 10.5 8H6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ar" viewBox="0 0 64 64">
+    <path d="M32 60V8M8 33L32 8l24 25" fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="miter"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="top">
+  <a class="brand" href="index.html">
+    <!-- LOGO SLOT: Replace inline SVG mark below with official VeVuild logo asset -->
+    <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+      <rect width="32" height="32" fill="#cf2613"/>
+      <path d="M6 8l10 17L26 8h-4.5L16 17.5 10.5 8H6z" fill="#fff"/>
+    </svg>
+    <span>VeVuild Technologies</span>
+  </a>
+
+  <nav class="nav" id="site-nav" aria-label="Primary" data-open="false">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">Products &amp; Solutions</a>
+    <a href="industries.html">Industries</a>
+    <a href="about.html">About Us</a>
+    <a href="careers.html">Careers</a>
+    <a href="insights.html">Insights</a>
+  </nav>
+
+  <div class="header-actions">
+    <a class="btn-nav" href="contact.html" aria-current="page">Contact</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <span class="eyebrow">Contact Us &middot; WE BUILD WHAT'S NEXT.</span>
+    <h1>Let's talk about what's next.</h1>
+    <p class="lead">Tell us about your project, idea or question. We will get back to you as soon as we can.</p>
+  </section>
+
+  <section class="section" aria-labelledby="enquiry-heading">
+    <div class="split">
+      <div>
+        <h2 id="enquiry-heading" style="font-size:clamp(26px,3.2vw,40px);margin-bottom:24px">Send an enquiry</h2>
+
+        <form id="contact-form" class="form-grid" novalidate>
+          <div class="error-summary" id="contact-summary" role="alert" tabindex="-1" hidden></div>
+
+          <div class="hp-field" aria-hidden="true">
+            <label for="contact-website">Website</label>
+            <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label for="contact-name">Name <span class="req" aria-hidden="true">*</span></label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required aria-describedby="e-contact-name">
+            <p class="err" id="e-contact-name" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="contact-email">Work email <span class="req" aria-hidden="true">*</span></label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="e-contact-email">
+            <p class="err" id="e-contact-email" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="contact-company">Company</label>
+            <input id="contact-company" name="company" type="text" autocomplete="organization">
+          </div>
+
+          <div class="field">
+            <label for="contact-type">Enquiry type <span class="req" aria-hidden="true">*</span></label>
+            <select id="contact-type" name="enquiry_type" required aria-describedby="e-contact-type">
+              <option value="">Select enquiry type</option>
+              <option value="Business enquiry">Business enquiry</option>
+              <option value="Partnership">Partnership</option>
+              <option value="Careers">Careers</option>
+              <option value="Other">Other</option>
+            </select>
+            <p class="err" id="e-contact-type" aria-live="polite"></p>
+          </div>
+
+          <div class="field field-full">
+            <label for="contact-message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="contact-message" name="message" rows="5" required aria-describedby="e-contact-message"></textarea>
+            <p class="err" id="e-contact-message" aria-live="polite"></p>
+          </div>
+
+          <div class="field field-full">
+            <div class="check-field">
+              <input id="contact-consent" name="consent" type="checkbox" required aria-describedby="e-contact-consent">
+              <label for="contact-consent">I agree to the <a href="privacy.html">Privacy Policy</a> <span class="req" aria-hidden="true">*</span></label>
+            </div>
+            <p class="err" id="e-contact-consent" aria-live="polite"></p>
+          </div>
+
+          <p class="note field-full" id="contact-note" role="status" aria-live="polite"></p>
+
+          <div class="field-full">
+            <button class="btn" id="contact-submit" type="submit">Send Enquiry</button>
+          </div>
+        </form>
+
+        <div class="done" id="contact-done" hidden tabindex="-1" role="status" aria-live="polite">
+          <h3>Message received.</h3>
+          <p>Thank you. We have received your message and will reply soon.</p>
+          <button type="button" class="btn line" data-reset-form>Send another message</button>
+        </div>
+      </div>
+
+      <aside class="contact-aside" aria-label="Direct contact details">
+        <div class="aside-block">
+          <span class="eyebrow">Email</span>
+          <h2>General enquiries</h2>
+          <p>[PLACEHOLDER: official email]</p>
+        </div>
+
+        <div class="aside-block">
+          <span class="eyebrow">Business</span>
+          <h2>Business enquiries</h2>
+          <p>For project, partnership and business enquiries, write to [PLACEHOLDER: business email].</p>
+        </div>
+
+        <div class="aside-block">
+          <span class="eyebrow">Location</span>
+          <h2>Address</h2>
+          <p>[PLACEHOLDER: office address, if applicable]</p>
+        </div>
+
+        <div class="aside-block">
+          <span class="eyebrow">Channels</span>
+          <h2>Follow us</h2>
+          <p class="placeholder-box" style="margin-top:8px">Official social links will be linked here once supplied by the Founder.</p>
+          <div class="social-links">
+            <span class="chip">[PLACEHOLDER: LinkedIn]</span>
+            <span class="chip">[PLACEHOLDER: X/Twitter]</span>
+            <span class="chip">[PLACEHOLDER: GitHub]</span>
+            <span class="chip">[PLACEHOLDER: Instagram]</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="contact-cta-heading">
+    <div>
+      <h2 id="contact-cta-heading">Explore how we work.</h2>
+      <p>Review our six core engineering, AI, and automation capabilities.</p>
+    </div>
+    <a class="btn line" href="services.html">Explore Services</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <p class="footer-brand">VeVuild Technologies</p>
+      <p>Intelligent software, AI-powered solutions, and automation systems for businesses worldwide.</p>
+    </div>
+
+    <div class="footer-col">
+      <h2>Navigation</h2>
+      <ul class="footer-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="products.html">Products &amp; Solutions</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h2>Contact</h2>
+      <div class="footer-meta">
+        <p>[PLACEHOLDER: official email]</p>
+        <p>[PLACEHOLDER: business email]</p>
+        <p>[PLACEHOLDER: office address, if applicable]</p>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h2>Connect</h2>
+      <ul class="footer-list">
+        <li><a href="contact.html">[PLACEHOLDER: LinkedIn]</a></li>
+        <li><a href="contact.html">[PLACEHOLDER: X/Twitter]</a></li>
+        <li><a href="contact.html">[PLACEHOLDER: GitHub]</a></li>
+        <li><a href="contact.html">[PLACEHOLDER: Instagram]</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 VeVuild Technologies. All rights reserved.</p>
+    <div class="footer-legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js" defer></script>
+</body>
+</html>
